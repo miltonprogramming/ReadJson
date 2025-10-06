@@ -25,7 +25,7 @@ public class ReadJson {
         file.put("Tution Fees", new Double(65400));
 
 
-        // To print in JSON format.
+        // To print in JSON format .
         System.out.print(file.get("Tution Fees"));
         pull();
 
